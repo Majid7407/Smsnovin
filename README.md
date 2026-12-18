@@ -1,2 +1,2 @@
 # Smsnovin
-Novinaisms
+.Novin SMS Assistant
